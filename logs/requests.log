@@ -11,3 +11,12 @@
 [2026-12-14T08:57:47.774Z] GET /favicon.ico 404 0ms
 [2026-12-14T08:58:03.815Z] GET /api/games?platform=PC 200 1ms
 [2026-12-14T08:58:03.837Z] GET /favicon.ico 404 0ms
+[2026-12-14T09:03:11.860Z] GET /api/games 200 4ms
+[2026-12-14T09:17:47.318Z] POST /api/games 201 6ms
+[2026-12-14T09:20:04.658Z] GET /api/games?platform=PC 200 0ms
+[2026-12-14T09:20:04.676Z] GET /favicon.ico 404 0ms
+[2026-12-14T09:20:10.512Z] GET /favicon.ico 404 0ms
+[2026-12-14T09:20:12.293Z] GET / 200 1ms
+[2026-12-14T09:20:12.319Z] GET /app.js 200 0ms
+[2026-12-14T09:20:12.319Z] GET /style.css 200 1ms
+[2026-12-14T09:20:12.331Z] GET /api/games 200 1ms

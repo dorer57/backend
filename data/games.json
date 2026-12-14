@@ -108,5 +108,16 @@
     "completed": false,
     "achievementsPercent": 68,
     "coverUrl": ""
+  },
+  {
+    "id": "cdc64180-f2c1-485b-b153-449886a7c14f",
+    "title": "Left 4 Dead 2",
+    "platform": "PC",
+    "releaseYear": 2009,
+    "genre": "Shooter",
+    "hoursPlayed": 72,
+    "completed": true,
+    "achievementsPercent": 73,
+    "coverUrl": ""
   }
 ]

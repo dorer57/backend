@@ -2,11 +2,69 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Game Collection</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <h1>My Game Collection</h1>
+  <div class="page">
+    <header class="header">
+      <h1>My Game Collection</h1>
+      <select id="platform-filter">
+        <option value="">All platforms</option>
+        <option value="PC">PC</option>
+        <option value="PlayStation 2">PlayStation 2</option>
+        <option value="PlayStation 4">PlayStation 4</option>
+        <option value="PlayStation 5">PlayStation 5</option>
+        <option value="Xbox Series X">Xbox Series X</option>
+        <option value="Nintendo Switch">Nintendo Switch</option>
+      </select>
+    </header>
+
+    <p id="counter" class="counter"></p>
+
+    <details class="add-panel">
+      <summary>+ Add a game</summary>
+      <form id="game-form" class="game-form">
+        <label>Title
+          <input type="text" id="title">
+        </label>
+        <label>Platform
+          <select id="platform">
+            <option value="PC">PC</option>
+            <option value="PlayStation 2">PlayStation 2</option>
+            <option value="PlayStation 4">PlayStation 4</option>
+            <option value="PlayStation 5">PlayStation 5</option>
+            <option value="Xbox Series X">Xbox Series X</option>
+            <option value="Nintendo Switch">Nintendo Switch</option>
+          </select>
+        </label>
+        <label>Release year
+          <input type="number" id="releaseYear">
+        </label>
+        <label>Genre
+          <input type="text" id="genre">
+        </label>
+        <label>Hours played
+          <input type="number" id="hoursPlayed">
+        </label>
+        <label>Achievements % (optional)
+          <input type="number" id="achievementsPercent">
+        </label>
+        <label>Cover URL (optional)
+          <input type="text" id="coverUrl">
+        </label>
+        <label class="checkbox">
+          <input type="checkbox" id="completed"> Completed
+        </label>
+        <button type="submit">Add game</button>
+        <p id="form-error" class="form-error"></p>
+      </form>
+    </details>
+
+    <main id="games-list" class="games-list"></main>
+  </div>
+
   <script src="/app.js"></script>
 </body>
 </html>
