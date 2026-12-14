@@ -44,3 +44,15 @@
 [2026-12-14T09:28:56.835Z] GET /app.js 200 1ms
 [2026-12-14T09:28:56.836Z] GET /style.css 200 2ms
 [2026-12-14T09:28:56.849Z] GET /api/games 200 0ms
+[2026-12-14T09:30:59.507Z] GET / 200 1ms
+[2026-12-14T09:30:59.530Z] GET /app.js 200 1ms
+[2026-12-14T09:30:59.531Z] GET /style.css 200 1ms
+[2026-12-14T09:30:59.537Z] GET /api/games 200 1ms
+[2026-12-14T09:31:31.413Z] GET /api/games?platform=Xbox%20Series%20X 200 1ms
+[2026-12-14T09:31:33.301Z] GET /api/games?platform=PC 200 0ms
+[2026-12-14T09:31:34.650Z] GET /api/games?platform=PlayStation%202 200 1ms
+[2026-12-14T09:31:36.343Z] GET /api/games?platform=Nintendo%20Switch 200 1ms
+[2026-12-14T09:31:38.250Z] GET /api/games?platform=PlayStation%205 200 1ms
+[2026-12-14T09:31:39.279Z] GET /api/games 200 1ms
+[2026-12-14T09:31:40.251Z] GET /api/games?platform=PC 200 1ms
+[2026-12-14T09:31:52.675Z] GET /api/games 200 1ms
