@@ -8,7 +8,7 @@
     "hoursPlayed": 72,
     "completed": true,
     "achievementsPercent": 73,
-    "coverUrl": ""
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/library_600x900.jpg"
   },
   {
     "id": "efad8f8a-1b36-4c2a-b13f-0e3f54d52515",
@@ -19,7 +19,7 @@
     "hoursPlayed": 31,
     "completed": true,
     "achievementsPercent": 63,
-    "coverUrl": ""
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/library_600x900.jpg"
   },
   {
     "id": "b6fdadf3-52d5-4c1a-8c29-a00a62d6ada7",
@@ -30,7 +30,7 @@
     "hoursPlayed": 18,
     "completed": true,
     "achievementsPercent": 82,
-    "coverUrl": ""
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/220/library_600x900.jpg"
   },
   {
     "id": "caa36760-3e25-4385-be85-3ef691705299",
@@ -41,7 +41,7 @@
     "hoursPlayed": 9,
     "completed": false,
     "achievementsPercent": 35,
-    "coverUrl": ""
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/47780/library_600x900.jpg"
   },
   {
     "id": "66919c84-cf1e-47bf-a94e-082b9afa110a",
@@ -52,7 +52,7 @@
     "hoursPlayed": 54,
     "completed": false,
     "achievementsPercent": 60,
-    "coverUrl": ""
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/library_600x900.jpg"
   },
   {
     "id": "c1b5bd0f-36bc-491c-8871-8dc4a7176707",
@@ -63,7 +63,7 @@
     "hoursPlayed": 120,
     "completed": true,
     "achievementsPercent": 85,
-    "coverUrl": ""
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1256670/library_600x900.jpg"
   },
   {
     "id": "0a7b75b5-2797-4860-9895-f38bd94f74a4",
@@ -74,7 +74,7 @@
     "hoursPlayed": 22,
     "completed": true,
     "achievementsPercent": 90,
-    "coverUrl": ""
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1809540/library_600x900.jpg"
   },
   {
     "id": "08121a0f-c7ca-4e97-875b-820550f50971",
@@ -96,7 +96,7 @@
     "hoursPlayed": 25,
     "completed": false,
     "achievementsPercent": 31,
-    "coverUrl": ""
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/17390/library_600x900.jpg"
   },
   {
     "id": "e347b2bc-0fa2-4f16-9e45-c3b41d265515",
@@ -107,17 +107,6 @@
     "hoursPlayed": 30,
     "completed": false,
     "achievementsPercent": 68,
-    "coverUrl": ""
-  },
-  {
-    "id": "cdc64180-f2c1-485b-b153-449886a7c14f",
-    "title": "Left 4 Dead 2",
-    "platform": "PC",
-    "releaseYear": 2009,
-    "genre": "Shooter",
-    "hoursPlayed": 72,
-    "completed": true,
-    "achievementsPercent": 73,
-    "coverUrl": ""
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1144200/library_600x900.jpg"
   }
 ]

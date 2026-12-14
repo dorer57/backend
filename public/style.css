@@ -117,8 +117,7 @@ button:hover {
   transition: transform 0.15s;
 }
 
-.card:hover,
-.card:focus {
+.card:hover {
   transform: scale(1.04) translateY(-3px);
   outline: 2px solid #8b5cf6;
   outline-offset: 2px;
@@ -161,8 +160,7 @@ button:hover {
   transition: transform 0.2s;
 }
 
-.card:hover .info,
-.card:focus .info {
+.card:hover .info {
   transform: translateY(0);
 }
 

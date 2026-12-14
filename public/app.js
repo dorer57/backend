@@ -57,7 +57,7 @@ function createCard(game, index) {
   }
 
   return `
-    <div class="card" tabindex="0">
+    <div class="card">
       <div class="cover" style="background: ${color}">
         <span class="cover-title">${game.title}</span>
         ${coverImage}
