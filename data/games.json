@@ -1,0 +1,112 @@
+[
+  {
+    "id": "b3f1c6a2-7d4e-4a8b-9c21-5e6f7a8b9c01",
+    "title": "Left 4 Dead 2",
+    "platform": "PC",
+    "releaseYear": 2009,
+    "genre": "Shooter",
+    "hoursPlayed": 72,
+    "completed": true,
+    "achievementsPercent": 73,
+    "coverUrl": ""
+  },
+  {
+    "id": "c4a2d7b3-8e5f-4b9c-ad32-6f7a8b9c0d12",
+    "title": "Portal 2",
+    "platform": "PC",
+    "releaseYear": 2011,
+    "genre": "Puzzle",
+    "hoursPlayed": 31,
+    "completed": true,
+    "achievementsPercent": 63,
+    "coverUrl": ""
+  },
+  {
+    "id": "d5b3e8c4-9f6a-4cad-be43-7a8b9c0d1e23",
+    "title": "Half-Life 2",
+    "platform": "PC",
+    "releaseYear": 2004,
+    "genre": "Shooter",
+    "hoursPlayed": 18,
+    "completed": true,
+    "achievementsPercent": 82,
+    "coverUrl": ""
+  },
+  {
+    "id": "e6c4f9d5-0a7b-4dbe-8f54-8b9c0d1e2f34",
+    "title": "Dead Space 2",
+    "platform": "PC",
+    "releaseYear": 2011,
+    "genre": "Horror",
+    "hoursPlayed": 9,
+    "completed": false,
+    "achievementsPercent": 35,
+    "coverUrl": ""
+  },
+  {
+    "id": "f7d5a0e6-1b8c-4ecf-9a65-9c0d1e2f3a45",
+    "title": "Subnautica",
+    "platform": "PC",
+    "releaseYear": 2018,
+    "genre": "Survival",
+    "hoursPlayed": 54,
+    "completed": false,
+    "achievementsPercent": 60,
+    "coverUrl": ""
+  },
+  {
+    "id": "a8e6b1f7-2c9d-4fd0-ab76-0d1e2f3a4b56",
+    "title": "Library of Ruina",
+    "platform": "PC",
+    "releaseYear": 2021,
+    "genre": "Card game",
+    "hoursPlayed": 120,
+    "completed": true,
+    "achievementsPercent": 85,
+    "coverUrl": ""
+  },
+  {
+    "id": "b9f7c2a8-3d0e-4ae1-bc87-1e2f3a4b5c67",
+    "title": "Nine Sols",
+    "platform": "Nintendo Switch",
+    "releaseYear": 2024,
+    "genre": "Metroidvania",
+    "hoursPlayed": 22,
+    "completed": true,
+    "achievementsPercent": 90,
+    "coverUrl": ""
+  },
+  {
+    "id": "c0a8d3b9-4e1f-4bf2-8d98-2f3a4b5c6d78",
+    "title": "Silent Hill 2",
+    "platform": "PlayStation 2",
+    "releaseYear": 2002,
+    "genre": "Horror",
+    "hoursPlayed": 7,
+    "completed": true,
+    "achievementsPercent": null,
+    "coverUrl": ""
+  },
+  {
+    "id": "d1b9e4c0-5f2a-4c03-9ea9-3a4b5c6d7e89",
+    "title": "Spore",
+    "platform": "PC",
+    "releaseYear": 2008,
+    "genre": "Action-adventure",
+    "hoursPlayed": 25,
+    "completed": false,
+    "achievementsPercent": 31,
+    "coverUrl": ""
+  },
+  {
+    "id": "e2c0f5d1-6a3b-4d14-afba-4b5c6d7e8f90",
+    "title": "Ready or Not",
+    "platform": "PC",
+    "releaseYear": 2023,
+    "genre": "Tactical shooter",
+    "hoursPlayed": 30,
+    "completed": false,
+    "achievementsPercent": 68,
+    "coverUrl": ""
+  }
+]
