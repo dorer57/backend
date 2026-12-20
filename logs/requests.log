@@ -119,3 +119,7 @@
 [2026-12-20T20:54:39.273Z] GET /api/games?platform=PlayStation%205 200 1ms
 [2026-12-20T20:54:40.397Z] GET /api/games?platform=Xbox%20Series%20X 200 0ms
 [2026-12-20T20:54:41.212Z] GET /api/games 200 1ms
+[2026-12-20T21:55:34.414Z] GET / 200 1ms
+[2026-12-20T21:55:34.441Z] GET /style.css 200 1ms
+[2026-12-20T21:55:34.441Z] GET /app.js 200 1ms
+[2026-12-20T21:55:34.449Z] GET /api/games 200 0ms
