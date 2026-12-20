@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import * as gamesController from '../controllers/games.controller.js';
-import { validateFullGame } from '../middleware/validateGame.js';
+import { validateFullGame, validatePartialGame } from '../middleware/validateGame.js';
 import { methodNotAllowed } from '../middleware/methodNotAllowed.js';
 
 const router = Router();
@@ -12,6 +12,9 @@ router.route('/')
 
 router.route('/:id')
   .get(gamesController.getGameById)
-  .all(methodNotAllowed('GET'));
+  .put(validateFullGame, gamesController.replaceGame)
+  .patch(validatePartialGame, gamesController.updateGame)
+  .delete(gamesController.deleteGame)
+  .all(methodNotAllowed('GET, PUT, PATCH, DELETE'));
 
 export default router;
