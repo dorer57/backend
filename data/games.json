@@ -57,7 +57,7 @@
   {
     "id": "c1b5bd0f-36bc-491c-8871-8dc4a7176707",
     "title": "Library of Ruina",
-    "platform": "PC",
+    "platform": "Nintendo Switch",
     "releaseYear": 2021,
     "genre": "Card game",
     "hoursPlayed": 120,
@@ -108,5 +108,115 @@
     "completed": false,
     "achievementsPercent": 68,
     "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1144200/library_600x900.jpg"
+  },
+    {
+    "id": "c8b76994-0562-456c-900d-d8a82917cf7f",
+    "title": "Resident Evil 4",
+    "platform": "PlayStation 5",
+    "releaseYear": 2023,
+    "genre": "Horror",
+    "hoursPlayed": 28,
+    "completed": true,
+    "achievementsPercent": 55,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/library_600x900.jpg"
+  },
+  {
+    "id": "e592cbbe-73d8-4c28-a8b3-20be87cdd577",
+    "title": "SOMA",
+    "platform": "PC",
+    "releaseYear": 2015,
+    "genre": "Horror",
+    "hoursPlayed": 12,
+    "completed": true,
+    "achievementsPercent": 70,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/282140/library_600x900.jpg"
+  },
+  {
+    "id": "3e5f3e4f-e3e5-444b-90bd-531ee66fcb36",
+    "title": "Peripeteia",
+    "platform": "PC",
+    "releaseYear": 2025,
+    "genre": "Immersive sim",
+    "hoursPlayed": 15,
+    "completed": false,
+    "achievementsPercent": null,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1437760/library_600x900.jpg"
+  },
+  {
+    "id": "bd562b5d-16a1-460b-b05d-c7b282e6bfa9",
+    "title": "SIGNALIS",
+    "platform": "PlayStation 4",
+    "releaseYear": 2022,
+    "genre": "Horror",
+    "hoursPlayed": 11,
+    "completed": true,
+    "achievementsPercent": 60,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1262350/library_600x900.jpg"
+  },
+  {
+    "id": "61cb805b-27bf-4d89-97f1-0fa1017f3cd8",
+    "title": "BeamNG.drive",
+    "platform": "PC",
+    "releaseYear": 2015,
+    "genre": "Simulation",
+    "hoursPlayed": 25,
+    "completed": null,
+    "achievementsPercent": 35,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/284160/library_600x900.jpg"
+  },
+  {
+    "id": "09a8d480-c692-488e-a1c6-2f0e32718906",
+    "title": "ENA: Dream BBQ",
+    "platform": "PC",
+    "releaseYear": 2025,
+    "genre": "Adventure",
+    "hoursPlayed": 6,
+    "completed": "in progress",
+    "achievementsPercent": 7,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2134320/library_600x900.jpg"
+  },
+  {
+    "id": "c9fc09a0-f89d-4cf9-a672-3624f75192f6",
+    "title": "Dying Light",
+    "platform": "PC",
+    "releaseYear": 2015,
+    "genre": "Survival",
+    "hoursPlayed": 40,
+    "completed": true,
+    "achievementsPercent": 38,
+    "coverUrl": "https://upload.wikimedia.org/wikipedia/ru/4/42/Dying_Light_Cover.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original"
+  },
+  {
+    "id": "bd5470e1-1981-45cd-8c4d-b96a75aeb891",
+    "title": "Garry's Mod",
+    "platform": "PC",
+    "releaseYear": 2006,
+    "genre": "Sandbox",
+    "hoursPlayed": 2556,
+    "completed": null,
+    "achievementsPercent": 72,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4000/library_600x900.jpg"
+  },
+  {
+    "id": "fdb80d45-efb8-47a3-9e11-5198852d2194",
+    "title": "Team Fortress 2",
+    "platform": "PC",
+    "releaseYear": 2007,
+    "genre": "Shooter",
+    "hoursPlayed": 42,
+    "completed": null,
+    "achievementsPercent": 64,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/440/library_600x900.jpg"
+  },
+  {
+    "id": "304a50a9-c49d-4e6c-868b-da790f0fd25e",
+    "title": "Black Mesa",
+    "platform": "PC",
+    "releaseYear": 2020,
+    "genre": "Shooter",
+    "hoursPlayed": 20,
+    "completed": true,
+    "achievementsPercent": 88,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/362890/library_600x900.jpg"
   }
 ]
