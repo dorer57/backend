@@ -7,14 +7,14 @@ const formError = document.getElementById('form-error');
 const coverColors = ['#3b2a63', '#2a3363', '#532a63', '#452a55'];
 
 async function loadGames() {
-  let url = '/api/games';
+  let url = '/api/games?limit=50';
   if (platformFilter.value !== '') {
-    url = '/api/games?platform=' + encodeURIComponent(platformFilter.value);
+    url = url + '&platform=' + encodeURIComponent(platformFilter.value);
   }
 
   const response = await fetch(url);
-  const games = await response.json();
-  showGames(games);
+  const result = await response.json();
+  showGames(result.data);
 }
 
 function showGames(games) {

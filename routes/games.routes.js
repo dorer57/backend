@@ -1,14 +1,19 @@
 import { Router } from 'express';
 import * as gamesController from '../controllers/games.controller.js';
 import { validateFullGame, validatePartialGame } from '../middleware/validateGame.js';
+import { validateQuery } from '../middleware/validateQuery.js';
 import { methodNotAllowed } from '../middleware/methodNotAllowed.js';
 
 const router = Router();
 
 router.route('/')
-  .get(gamesController.getGames)
+  .get(validateQuery, gamesController.getGames)
   .post(validateFullGame, gamesController.createGame)
   .all(methodNotAllowed('GET, POST'));
+
+router.route('/stats')
+  .get(gamesController.getStats)
+  .all(methodNotAllowed('GET'));
 
 router.route('/:id')
   .get(gamesController.getGameById)

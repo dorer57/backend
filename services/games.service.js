@@ -49,14 +49,108 @@ function checkDuplicate(games, title, platform, ignoreId) {
   }
 }
 
-export async function getGames(platform) {
-  const games = await readAll();
+function compareGames(a, b, field) {
+  if (field === 'title') {
+    return a.title.localeCompare(b.title);
+  }
+  return a[field] - b[field];
+}
 
-  if (platform) {
-    return games.filter((game) => game.platform === platform);
+export async function getGames(options) {
+  let games = await readAll();
+
+  if (options.platform) {
+    games = games.filter((game) => game.platform === options.platform);
   }
 
-  return games;
+  if (options.search) {
+    const search = options.search.trim().toLowerCase();
+    games = games.filter((game) =>
+      game.title.toLowerCase().includes(search) ||
+      game.genre.toLowerCase().includes(search)
+    );
+  }
+
+  if (options.sort) {
+    games.sort((a, b) => compareGames(a, b, options.sort));
+
+    if (options.order === 'desc') {
+      games.reverse();
+    }
+  }
+
+  const page = Number(options.page) || 1;
+  const limit = Number(options.limit) || 10;
+  const totalItems = games.length;
+  const totalPages = Math.ceil(totalItems / limit);
+
+  const start = (page - 1) * limit;
+  const data = games.slice(start, start + limit);
+
+  return {
+    data: data,
+    pagination: {
+      page: page,
+      limit: limit,
+      totalItems: totalItems,
+      totalPages: totalPages
+    }
+  };
+}
+
+export async function getStats() {
+  const games = await readAll();
+
+  const totalGames = games.length;
+  const completedGames = games.filter((game) => game.completed).length;
+
+  let completionRate = 0;
+  if (totalGames > 0) {
+    completionRate = Math.round((completedGames / totalGames) * 100);
+  }
+
+  let totalHours = 0;
+  let mostPlayed = null;
+  for (const game of games) {
+    totalHours += game.hoursPlayed;
+    if (mostPlayed === null || game.hoursPlayed > mostPlayed.hoursPlayed) {
+      mostPlayed = game;
+    }
+  }
+
+  const withAchievements = games.filter((game) => game.achievementsPercent !== null);
+  let achievementsSum = 0;
+  for (const game of withAchievements) {
+    achievementsSum += game.achievementsPercent;
+  }
+
+  let averageAchievements = 0;
+  if (withAchievements.length > 0) {
+    averageAchievements = Math.round(achievementsSum / withAchievements.length);
+  }
+
+  const byPlatform = {};
+  for (const game of games) {
+    if (byPlatform[game.platform] === undefined) {
+      byPlatform[game.platform] = 0;
+    }
+    byPlatform[game.platform] += 1;
+  }
+
+  let mostPlayedTitle = null;
+  if (mostPlayed !== null) {
+    mostPlayedTitle = mostPlayed.title;
+  }
+
+  return {
+    totalGames: totalGames,
+    completedGames: completedGames,
+    completionRate: completionRate,
+    totalHours: totalHours,
+    averageAchievements: averageAchievements,
+    mostPlayed: mostPlayedTitle,
+    byPlatform: byPlatform
+  };
 }
 
 export async function getGameById(id) {
