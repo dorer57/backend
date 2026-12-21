@@ -10,6 +10,13 @@
   <div class="page">
     <header class="header">
       <h1>My Game Collection</h1>
+      <button type="button" id="add-button">+ Add a game</button>
+    </header>
+
+    <section id="stats" class="stats"></section>
+
+    <section class="toolbar">
+      <input type="search" id="search-input" placeholder="Search by title or genre">
       <select id="platform-filter">
         <option value="">All platforms</option>
         <option value="PC">PC</option>
@@ -19,13 +26,33 @@
         <option value="Xbox Series X">Xbox Series X</option>
         <option value="Nintendo Switch">Nintendo Switch</option>
       </select>
-    </header>
+      <select id="sort-select">
+        <option value="">No sorting</option>
+        <option value="title">Title</option>
+        <option value="releaseYear">Release year</option>
+        <option value="hoursPlayed">Hours played</option>
+      </select>
+      <select id="order-select">
+        <option value="asc">Ascending</option>
+        <option value="desc">Descending</option>
+      </select>
+    </section>
 
-    <p id="counter" class="counter"></p>
+    <p id="message" class="message"></p>
 
-    <details class="add-panel">
-      <summary>+ Add a game</summary>
-      <form id="game-form" class="game-form">
+    <main id="games-list" class="games-list"></main>
+
+    <div class="pagination">
+      <button type="button" id="prev-button" class="secondary">Previous</button>
+      <span id="page-info"></span>
+      <button type="button" id="next-button" class="secondary">Next</button>
+    </div>
+  </div>
+
+  <dialog id="form-dialog">
+    <form id="game-form">
+      <h2 id="form-title">Add a game</h2>
+      <div class="form-grid">
         <label>Title
           <input type="text" id="title">
         </label>
@@ -51,19 +78,30 @@
         <label>Achievements % (optional)
           <input type="number" id="achievementsPercent">
         </label>
-        <label>Cover URL (optional)
+        <label class="wide">Cover URL (optional)
           <input type="text" id="coverUrl">
         </label>
         <label class="checkbox">
           <input type="checkbox" id="completed"> Completed
         </label>
-        <button type="submit">Add game</button>
-        <p id="form-error" class="form-error"></p>
-      </form>
-    </details>
+      </div>
+      <p id="form-error" class="form-error"></p>
+      <div class="dialog-buttons">
+        <button type="submit" id="form-submit">Add game</button>
+        <button type="button" id="form-cancel" class="secondary">Cancel</button>
+      </div>
+    </form>
+  </dialog>
 
-    <main id="games-list" class="games-list"></main>
-  </div>
+  <dialog id="details-dialog">
+    <div id="details-content" class="details"></div>
+    <div class="dialog-buttons">
+      <button type="button" id="complete-button">Mark as completed</button>
+      <button type="button" id="edit-button" class="secondary">Edit</button>
+      <button type="button" id="delete-button" class="danger">Delete</button>
+      <button type="button" id="close-button" class="secondary">Close</button>
+    </div>
+  </dialog>
 
   <script src="/main.js"></script>
 </body>

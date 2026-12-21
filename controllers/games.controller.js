@@ -1,8 +1,22 @@
 import * as gamesService from '../services/games.service.js';
 
 export async function getGames(req, res) {
-  const games = await gamesService.getGames(req.query.platform);
-  res.json(games);
+  const options = {
+    platform: req.query.platform,
+    search: req.query.search,
+    sort: req.query.sort,
+    order: req.query.order,
+    page: req.query.page,
+    limit: req.query.limit
+  };
+
+  const result = await gamesService.getGames(options);
+  res.json(result);
+}
+
+export async function getStats(req, res) {
+  const stats = await gamesService.getStats();
+  res.json(stats);
 }
 
 export async function getGameById(req, res) {

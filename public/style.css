@@ -29,6 +29,12 @@ h1 {
   font-size: 28px;
 }
 
+h2 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: 22px;
+}
+
 select,
 input {
   background: #241f35;
@@ -39,50 +45,12 @@ input {
   font-size: 14px;
 }
 
-.counter {
-  color: #8d87a3;
-  margin: 12px 0 20px;
-}
-
-.add-panel {
-  background: #1a1626;
-  border-radius: 8px;
-  padding: 12px 16px;
-  margin-bottom: 24px;
-}
-
-.add-panel summary {
-  color: #a78bfa;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.game-form {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 12px;
-  margin-top: 16px;
-}
-
-.game-form label {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  font-size: 13px;
-  color: #8d87a3;
-}
-
-.game-form .checkbox {
-  flex-direction: row;
-  align-items: center;
-}
-
 button {
   background: #8b5cf6;
   color: #ffffff;
   border: none;
   border-radius: 6px;
-  padding: 10px;
+  padding: 10px 16px;
   font-size: 14px;
   font-weight: bold;
   cursor: pointer;
@@ -92,9 +60,87 @@ button:hover {
   background: #7c4ee4;
 }
 
-.form-error {
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+button.secondary {
+  background: #2e2842;
+}
+
+button.secondary:hover {
+  background: #3a3352;
+}
+
+button.danger {
+  background: #b33a4a;
+}
+
+button.danger:hover {
+  background: #9a2f3e;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #1a1626;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.stat-value {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.stat-label {
+  color: #8d87a3;
+  font-size: 13px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.toolbar input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.message {
+  min-height: 20px;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.message.success {
+  color: #86efac;
+}
+
+.message.error {
+  color: #f87171;
+}
+
+.state {
   grid-column: 1 / -1;
-  margin: 0;
+  color: #8d87a3;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.state.error {
   color: #f87171;
 }
 
@@ -102,10 +148,6 @@ button:hover {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
   gap: 18px;
-}
-
-.empty {
-  color: #8d87a3;
 }
 
 .card {
@@ -131,6 +173,8 @@ button:hover {
   justify-content: center;
   padding: 12px;
   text-align: center;
+  border-radius: 6px;
+  overflow: hidden;
 }
 
 .cover-title {
@@ -164,7 +208,8 @@ button:hover {
   transform: translateY(0);
 }
 
-.info p {
+.info p,
+.details-text p {
   margin: 3px 0;
   font-size: 13px;
 }
@@ -208,4 +253,82 @@ button:hover {
 .in-progress {
   background: #2e2842;
   color: #d6cff0;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+  color: #8d87a3;
+  font-size: 14px;
+}
+
+dialog {
+  width: min(640px, 92vw);
+  background: #1a1626;
+  color: #e2deef;
+  border: 1px solid #3a3352;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #8d87a3;
+}
+
+.form-grid .wide {
+  grid-column: 1 / -1;
+}
+
+.form-grid .checkbox {
+  flex-direction: row;
+  align-items: center;
+}
+
+.form-error {
+  min-height: 18px;
+  margin: 12px 0 0;
+  color: #f87171;
+  font-size: 13px;
+}
+
+.dialog-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 20px;
+}
+
+.details .cover {
+  height: 240px;
+}
+
+.details .cover-title {
+  font-size: 15px;
+}
+
+.details-text .progress {
+  max-width: 240px;
 }
